@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <radialGradient id="panGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="55%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="#1c1917"/>
+  <circle cx="400" cy="225" r="170" fill="#292524" stroke="#57534e" stroke-width="10"/>
+  <circle cx="400" cy="225" r="142" fill="url(#panGrad)"/>
+  <ellipse cx="355" cy="185" rx="48" ry="18" fill="#fef3c7" opacity="0.28" transform="rotate(-18 355 185)"/>
+  <circle cx="435" cy="245" r="10" fill="#fed7aa" opacity="0.45"/>
+  <circle cx="375" cy="260" r="7" fill="#fef08a" opacity="0.4"/>
+  <rect x="562" y="210" width="120" height="28" rx="14" fill="#44403c"/>
+  <text x="32" y="418" fill="#e7e5e4" font-family="system-ui, sans-serif" font-size="18" font-weight="600">Glossy orange sheen • Moisture evaporated (Before adding milk)</text>
+</svg>

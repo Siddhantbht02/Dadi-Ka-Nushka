@@ -1,0 +1,40 @@
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Python / Packaging
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Real family videos & photos (Guardrail #8)
+ground-truth-data/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+!frontend/public/*.png
+!frontend/public/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local verification outputs
+tmp_outputs/
+tmp_one_shot_result.json
